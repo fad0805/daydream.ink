@@ -16,3 +16,8 @@ html {
 .layout-multiple-columns main[data-collapsed] {
   justify-content: safe center;
 }
+
+// Fully hide CW content until revealed
+[class*='contentWarningBlurActive'] {
+  display: none;
+}
