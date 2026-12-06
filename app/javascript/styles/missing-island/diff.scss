@@ -52,3 +52,9 @@ html {
     text-decoration: underline;
   }
 }
+
+// Compose textarea wrapper padding (missing-island only)
+[class*='feat_compose__textareaWrapper'] {
+  margin-inline: calc(-1 * var(--space-3));
+  padding-inline: var(--space-3);
+}
