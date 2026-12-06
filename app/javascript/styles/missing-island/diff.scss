@@ -54,7 +54,16 @@ html {
 }
 
 // Compose textarea wrapper padding (missing-island only)
+._feat_compose__textareaWrapper,
 [class*='feat_compose__textareaWrapper'] {
-  margin-inline: calc(-1 * var(--space-3));
   padding-inline: var(--space-3);
+}
+
+// Compose sensitive wrapper / textarea spacing (missing-island only)
+._feat_compose__sensitiveWrapper,
+[class*='feat_compose__sensitiveWrapper'],
+._feat_compose__textarea,
+[class*='feat_compose__textarea']:not([class*='textareaWrapper'], [class*='textareaMirror']) {
+  margin-inline: calc(-1 * var(--space-2));
+  padding: var(--space-3);
 }
