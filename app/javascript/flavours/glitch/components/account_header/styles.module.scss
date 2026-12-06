@@ -128,7 +128,7 @@
   padding: 16px;
   background: var(--color-bg-primary);
   color: var(--color-text-primary);
-  border-radius: 12px;
+  border-radius: var(--radius-3);
   box-shadow: var(--dropdown-shadow);
   max-width: 400px;
   box-sizing: border-box;
@@ -188,7 +188,7 @@ $button-fallback-breakpoint: $button-breakpoint + 55px;
 
   :global(.icon-button) {
     border: 1px solid var(--color-border-primary);
-    border-radius: 4px;
+    border-radius: var(--radius-1);
     box-sizing: content-box;
     padding: 5px;
 
@@ -384,7 +384,7 @@ $button-fallback-breakpoint: $button-breakpoint + 55px;
 }
 
 .bannerBase {
-  border-radius: 12px;
+  border-radius: var(--radius-3);
   background: var(--color-bg-secondary);
   gap: 12px;
   justify-content: center;

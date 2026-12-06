@@ -46,7 +46,7 @@
   color: var(--color-text-primary);
   background: var(--color-bg-primary);
   border: var(--bw-thin) solid var(--color-border-input);
-  border-radius: var(--space-2);
+  border-radius: var(--radius-2);
   outline: 0;
 
   @media screen and (width <= 600px) {

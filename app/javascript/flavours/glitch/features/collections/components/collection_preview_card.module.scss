@@ -1,7 +1,7 @@
 .wrapper {
   --lockup-padding: 12px;
 
-  border-radius: 12px;
+  border-radius: var(--radius-3);
   border: 1px solid var(--color-border-primary);
 }
 

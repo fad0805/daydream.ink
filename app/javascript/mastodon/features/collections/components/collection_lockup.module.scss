@@ -28,7 +28,7 @@
   padding: 3px;
   width: 18px;
   height: 18px;
-  border-radius: 8px;
+  border-radius: var(--radius-2);
   fill: var(--color-text-primary);
   background: var(--color-bg-warning-softest);
 }

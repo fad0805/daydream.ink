@@ -72,7 +72,7 @@
 
 .select {
   height: 36px;
-  border-radius: 8px;
+  border-radius: var(--radius-2);
   @include mixins.type-body;
 
   background-color: var(--color-bg-primary);

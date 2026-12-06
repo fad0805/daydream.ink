@@ -190,7 +190,7 @@
   color: var(--default-icon-color);
   border: 0;
   padding: 0;
-  border-radius: 4px;
+  border-radius: var(--radius-1);
   background: var(--default-bg-color);
   cursor: pointer;
   align-items: center;
@@ -241,7 +241,7 @@
 
     box-sizing: content-box;
     backdrop-filter: $backdrop-blur-filter;
-    border-radius: 4px;
+    border-radius: var(--radius-1);
     padding: 2px;
   }
 
@@ -684,7 +684,7 @@ body > [data-popover-placement] {
   overflow: hidden;
   margin-block-start: 16px;
   margin-inline-start: calc(var(--quote-margin) + var(--thread-margin, 0px));
-  border-radius: 12px;
+  border-radius: var(--radius-3);
   color: var(--color-text-primary);
   border: 1px solid var(--color-border-primary);
 }
@@ -722,7 +722,7 @@ body > [data-popover-placement] {
   letter-spacing: 0.25px;
   color: var(--color-text-secondary);
   background: var(--color-bg-brand-softest);
-  border-radius: 8px;
+  border-radius: var(--radius-2);
   cursor: default;
 }
 
@@ -1014,7 +1014,7 @@ a .account__avatar {
 .explore-suggestions-card {
   .icon-button {
     border: 1px solid var(--color-border-primary);
-    border-radius: 4px;
+    border-radius: var(--radius-1);
     box-sizing: content-box;
     padding: 5px;
 
@@ -1320,7 +1320,7 @@ a.account__display-name {
     z-index: 1;
     outline: 1px solid var(--color-border-media);
     outline-offset: -1px;
-    border-radius: 8px;
+    border-radius: var(--radius-2);
     overflow: hidden;
 
     canvas {
@@ -1376,7 +1376,7 @@ a.account__display-name {
   backdrop-filter: $backdrop-blur-filter;
   border: 1px solid var(--color-border-primary);
   padding: 4px;
-  border-radius: 4px;
+  border-radius: var(--radius-1);
   box-shadow: var(--dropdown-shadow);
   z-index: 9999;
 
@@ -1491,7 +1491,7 @@ a.account__display-name {
     text-decoration: none;
     color: inherit;
     text-align: inherit;
-    border-radius: 4px;
+    border-radius: var(--radius-1);
 
     &:focus,
     &:hover,
@@ -1562,12 +1562,12 @@ a.account__display-name {
   > .scrollable {
     border: 1px solid var(--color-border-primary);
     border-top: 0;
-    border-radius: 0 0 4px 4px;
+    border-radius: 0 0 var(--radius-1) var(--radius-1);
 
     &.about,
     &.privacy-policy {
       border-top: 1px solid var(--color-border-primary);
-      border-radius: 4px;
+      border-radius: var(--radius-1);
 
       @media screen and (max-width: $no-gap-breakpoint) {
         border-top: 0;
@@ -1814,7 +1814,7 @@ a.account__display-name {
 
 .copy-paste-text {
   background: var(--color-bg-secondary);
-  border-radius: 8px;
+  border-radius: var(--radius-2);
   border: 1px solid var(--color-border-primary);
   padding: 16px;
   color: var(--color-text-primary);
@@ -1885,7 +1885,7 @@ a.account__display-name {
   position: relative;
   overflow: hidden;
   display: flex;
-  border-radius: 4px;
+  border-radius: var(--radius-1);
   border: 1px solid var(--color-border-primary);
 }
 
@@ -1983,7 +1983,7 @@ a.account__display-name {
   color: var(--color-text-secondary);
   background-color: var(--color-bg-secondary);
   padding: 15px;
-  border-radius: 4px;
+  border-radius: var(--radius-1);
   margin-top: 4px;
   margin-bottom: 12px;
   font-size: 13px;
@@ -2014,7 +2014,7 @@ a.account__display-name {
   );
   background: transparent;
   border: none;
-  border-radius: 4px;
+  border-radius: var(--radius-1);
 
   &:hover,
   &:active,
@@ -2040,7 +2040,7 @@ a.account__display-name {
 
 .column-link__badge {
   display: inline-block;
-  border-radius: 4px;
+  border-radius: var(--radius-1);
   font-size: 12px;
   line-height: 19px;
   font-weight: bold;
@@ -2081,11 +2081,11 @@ a.account__display-name {
   text-decoration: none;
   overflow: hidden;
   border: 1px solid var(--color-border-primary);
-  border-radius: 8px;
+  border-radius: var(--radius-2);
   contain: inline-size layout paint style;
 
   &.bottomless {
-    border-radius: 8px 8px 0 0;
+    border-radius: var(--radius-2) var(--radius-2) 0 0;
   }
 
   &__actions {
@@ -2102,7 +2102,7 @@ a.account__display-name {
     & > div {
       color: var(--color-text-on-media);
       background: rgb(from var(--color-bg-media) r g b / 60%);
-      border-radius: 8px;
+      border-radius: var(--radius-2);
       padding: 12px 9px;
       backdrop-filter: $backdrop-blur-filter;
       flex: 0 0 auto;
@@ -2298,16 +2298,16 @@ a.status-card {
 .status-card__image,
 .status-card__image-image,
 .status-card__image-preview {
-  border-start-start-radius: 8px;
+  border-start-start-radius: var(--radius-2);
   border-start-end-radius: 0;
   border-end-end-radius: 0;
-  border-end-start-radius: 8px;
+  border-end-start-radius: var(--radius-2);
 }
 
 .status-card.expanded .status-card__image,
 .status-card.expanded .status-card__image-image,
 .status-card.expanded .status-card__image-preview {
-  border-start-end-radius: 8px;
+  border-start-end-radius: var(--radius-2);
   border-end-end-radius: 0;
   border-end-start-radius: 0;
 }
@@ -2636,7 +2636,7 @@ a.status-card {
     &__label {
       background-color: var(--color-bg-media);
       backdrop-filter: $backdrop-blur-filter;
-      border-radius: 8px;
+      border-radius: var(--radius-2);
       padding: 12px 16px;
       display: flex;
       align-items: center;
@@ -2830,7 +2830,7 @@ a.status-card {
 
     &__option {
       color: var(--color-text-primary);
-      border-radius: 4px;
+      border-radius: var(--radius-1);
       font-size: 14px;
 
       &--is-focused,
@@ -2972,7 +2972,7 @@ a.status-card {
   bottom: 0;
   inset-inline-start: 0;
   z-index: -1;
-  border-radius: 4px;
+  border-radius: var(--radius-1);
   background: var(--color-bg-primary);
   box-shadow: 0 0 5px var(--color-shadow-primary);
 }
@@ -2987,7 +2987,7 @@ a.status-card {
   font-size: 18px;
   font-weight: bold;
   border: 2px dashed var(--color-border-primary);
-  border-radius: 4px;
+  border-radius: var(--radius-1);
 }
 
 .privacy-dropdown__dropdown,
@@ -2996,7 +2996,7 @@ a.status-card {
   background: var(--color-bg-primary);
   border: 1px solid var(--color-border-primary);
   padding: 4px;
-  border-radius: 4px;
+  border-radius: var(--radius-1);
   overflow: hidden;
   z-index: 2;
 
@@ -3028,7 +3028,7 @@ a.status-card {
     font-size: 14px;
     padding: 4px 8px;
     border: 1px solid var(--color-border);
-    border-radius: 4px;
+    border-radius: var(--radius-1);
     background: var(--color-bg-primary);
     color: var(--color-text-primary);
   }
@@ -3058,7 +3058,7 @@ a.status-card {
     color: var(--color-text-secondary);
     background: transparent;
     border: 1px solid var(--color-border-primary);
-    border-radius: 4px;
+    border-radius: var(--radius-1);
     cursor: pointer;
 
     &:hover {
@@ -3073,7 +3073,7 @@ a.status-card {
     color: var(--color-text-on-brand-base);
     background: var(--color-bg-brand-base);
     border: none;
-    border-radius: 4px;
+    border-radius: var(--radius-1);
     cursor: pointer;
 
     &:hover:not(:disabled) {
@@ -3136,7 +3136,7 @@ a.status-card {
   display: flex;
   align-items: center;
   gap: 12px;
-  border-radius: 4px;
+  border-radius: var(--radius-1);
   color: var(--color-text-primary);
 
   // Make sure adjacent hover/active states don't have a meeting radius.
@@ -3259,7 +3259,7 @@ a.status-card {
         letter-spacing: 0.25px;
         font-weight: bold;
         padding: 8px 12px;
-        border-radius: 4px;
+        border-radius: var(--radius-1);
         overflow: hidden;
         white-space: nowrap;
         text-overflow: ellipsis;
@@ -3301,7 +3301,7 @@ a.status-card {
     width: 100%;
     background: var(--color-bg-primary);
     border: 1px solid var(--color-border-primary);
-    border-radius: 0 0 4px 4px;
+    border-radius: 0 0 var(--radius-1) var(--radius-1);
     box-shadow: var(--dropdown-shadow);
     z-index: 99;
     font-size: 13px;
@@ -3348,7 +3348,7 @@ a.status-card {
         color: var(--color-text-secondary);
         padding: 10px;
         cursor: pointer;
-        border-radius: 4px;
+        border-radius: var(--radius-1);
         text-align: start;
         text-overflow: ellipsis;
         overflow: hidden;
@@ -3721,7 +3721,7 @@ a.status-card {
   background: var(--color-bg-primary);
   backdrop-filter: $backdrop-blur-filter;
   border: 1px solid var(--color-border-primary);
-  border-radius: 16px;
+  border-radius: var(--radius-4);
 
   &__error {
     padding: 24px;
@@ -3768,13 +3768,13 @@ a.status-card {
   }
 
   &__top {
-    border-radius: 16px 16px 0 0;
+    border-radius: var(--radius-4) var(--radius-4) 0 0;
     border-bottom-width: 0;
     gap: 16px;
   }
 
   &__bottom {
-    border-radius: 0 0 16px 16px;
+    border-radius: 0 0 var(--radius-4) var(--radius-4);
     border-top: 0;
 
     @media screen and (max-width: $mobile-breakpoint) {
@@ -3955,7 +3955,7 @@ a.status-card {
   background: var(--color-bg-primary);
   backdrop-filter: $backdrop-blur-filter;
   border: 1px solid var(--color-border-primary);
-  border-radius: 16px;
+  border-radius: var(--radius-4);
 
   &__header {
     box-sizing: border-box;
@@ -4014,7 +4014,7 @@ a.status-card {
       .gifv video {
         outline: 1px solid var(--color-border-media);
         outline-offset: -1px;
-        border-radius: 8px;
+        border-radius: var(--radius-2);
       }
 
       img,
@@ -4042,7 +4042,7 @@ a.status-card {
     box-shadow: var(--dropdown-shadow);
     max-width: 320px;
     padding: 16px;
-    border-radius: 8px;
+    border-radius: var(--radius-2);
     z-index: 9999 !important;
     font-size: 14px;
     line-height: 20px;
@@ -4240,7 +4240,7 @@ a.status-card {
     border: 0;
     border: 1px solid var(--color-border-primary);
     outline: 0;
-    border-radius: 4px;
+    border-radius: var(--radius-1);
     margin: 20px 0;
 
     &:focus {
@@ -4292,7 +4292,7 @@ a.status-card {
 }
 
 .actions-modal {
-  border-radius: 8px 8px 0 0;
+  border-radius: var(--radius-2) var(--radius-2) 0 0;
   background: var(--color-bg-primary);
   backdrop-filter: $backdrop-blur-filter;
   border-color: var(--color-border-primary);
@@ -4502,7 +4502,7 @@ a.status-card {
   display: flex;
   font-size: 14px;
   border: 1px solid var(--color-border-primary);
-  border-radius: 4px;
+  border-radius: var(--radius-1);
   margin-top: 16px;
   overflow: hidden;
 
@@ -4563,7 +4563,7 @@ a.status-card {
   box-sizing: border-box;
   margin-top: 8px;
   overflow: hidden;
-  border-radius: 8px;
+  border-radius: var(--radius-2);
   position: relative;
   width: 100%;
   max-width: 100%;
@@ -4807,7 +4807,7 @@ a.status-card {
   aspect-ratio: 16 / 9;
   color: var(--player-foreground-color);
   background: var(--player-background-color);
-  border-radius: 8px;
+  border-radius: var(--radius-2);
   outline: 1px solid var(--color-border-media);
   outline-offset: -1px;
 
@@ -4944,7 +4944,7 @@ a.status-card {
   color: var(--color-text-on-media);
   background: var(--color-bg-media);
   max-height: var(--max-media-height-small);
-  border-radius: 8px;
+  border-radius: var(--radius-2);
   box-sizing: border-box;
   display: flex;
   outline: 1px solid var(--color-border-media);
@@ -5102,7 +5102,7 @@ a.status-card {
       content: '';
       width: 50px;
       background: rgb(from var(--color-text-on-media) r g b / 35%);
-      border-radius: 4px;
+      border-radius: var(--radius-1);
       display: block;
       box-sizing: border-box;
       position: absolute;
@@ -5120,7 +5120,7 @@ a.status-card {
       box-sizing: border-box;
       position: absolute;
       height: 4px;
-      border-radius: 4px;
+      border-radius: var(--radius-1);
       inset-inline-start: 0;
       top: 50%;
       transform: translate(0, -50%);
@@ -5167,7 +5167,7 @@ a.status-card {
       content: '';
       width: 100%;
       background: rgb(from var(--color-text-on-media) r g b / 35%);
-      border-radius: 4px;
+      border-radius: var(--radius-1);
       display: block;
       position: absolute;
       height: 4px;
@@ -5180,7 +5180,7 @@ a.status-card {
       position: absolute;
       box-sizing: border-box;
       height: 4px;
-      border-radius: 4px;
+      border-radius: var(--radius-1);
       top: 14px;
       background: var(--color-text-on-media);
 
@@ -5233,7 +5233,7 @@ a.status-card {
     color: var(--color-text-on-media);
     background: var(--color-bg-media);
     backdrop-filter: $backdrop-blur-filter;
-    border-radius: 8px;
+    border-radius: var(--radius-2);
     padding: 16px 24px;
     display: flex;
     flex-direction: column;
@@ -5289,7 +5289,7 @@ a.status-card {
 
 .scrollable .account-card__header {
   img {
-    border-radius: 4px;
+    border-radius: var(--radius-1);
   }
 }
 
@@ -5351,7 +5351,7 @@ a.status-card {
         transform: translateX(-50%);
         width: 40px;
         height: 3px;
-        border-radius: 4px 4px 0 0;
+        border-radius: var(--radius-1) var(--radius-1) 0 0;
         background: var(--color-text-brand);
       }
 
@@ -5920,7 +5920,7 @@ noscript {
   box-shadow: var(--dropdown-shadow);
 
   &__footer {
-    border-radius: 0 0 4px 4px;
+    border-radius: 0 0 var(--radius-1) var(--radius-1);
     background: var(--color-bg-secondary);
     backdrop-filter: $backdrop-blur-filter;
     border: 1px solid var(--color-border-primary);
@@ -5931,7 +5931,7 @@ noscript {
   }
 
   &__header {
-    border-radius: 4px 4px 0 0;
+    border-radius: var(--radius-1) var(--radius-1) 0 0;
     background: var(--color-bg-secondary);
     backdrop-filter: $backdrop-blur-filter;
     border: 1px solid var(--color-border-primary);
@@ -5978,7 +5978,7 @@ noscript {
 }
 
 .picture-in-picture-placeholder {
-  border-radius: 8px;
+  border-radius: var(--radius-2);
   box-sizing: border-box;
   border: 1px dashed var(--color-border-primary);
   display: flex;
@@ -6107,7 +6107,7 @@ noscript {
 
       &__pill {
         background: var(--color-bg-tertiary);
-        border-radius: 4px;
+        border-radius: var(--radius-1);
         color: inherit;
         text-decoration: none;
         padding: 4px 12px;
@@ -6150,7 +6150,7 @@ noscript {
     }
 
     img {
-      border-radius: 8px;
+      border-radius: var(--radius-2);
       display: block;
       margin: 0;
       width: 100%;
@@ -6159,7 +6159,7 @@ noscript {
     }
 
     &__preview {
-      border-radius: 8px;
+      border-radius: var(--radius-2);
       display: block;
       margin: 0;
       width: 100%;
@@ -6219,7 +6219,7 @@ noscript {
 
   &__hero {
     display: block;
-    border-radius: 4px;
+    border-radius: var(--radius-1);
     width: 100%;
     height: auto;
     margin-bottom: 20px;
@@ -6292,7 +6292,7 @@ noscript {
   overflow: visible;
   position: relative;
   display: block;
-  border-radius: 16px;
+  border-radius: var(--radius-4);
   background: var(--color-bg-primary);
   backdrop-filter: $backdrop-blur-filter;
   border: 1px solid var(--color-border-primary);
@@ -6300,7 +6300,7 @@ noscript {
   box-sizing: border-box;
 
   @media screen and (max-width: $mobile-breakpoint) {
-    border-radius: 16px 16px 0 0;
+    border-radius: var(--radius-4) var(--radius-4) 0 0;
     border-bottom: 0;
     padding-bottom: 32px;
   }
@@ -6455,7 +6455,7 @@ noscript {
   padding: 20px;
 
   @media screen and (min-width: $no-gap-breakpoint) {
-    border-radius: 4px;
+    border-radius: var(--radius-1);
   }
 
   &__body {
@@ -6622,7 +6622,7 @@ noscript {
   code {
     font-size: 0.875em;
     background: var(--color-bg-secondary);
-    border-radius: 4px;
+    border-radius: var(--radius-1);
     padding: 0.2em 0.3em;
   }
 
@@ -6756,7 +6756,7 @@ noscript {
   border-top: 1px solid var(--color-border-primary);
 
   @media screen and (min-width: $no-gap-breakpoint) {
-    border-radius: 4px;
+    border-radius: var(--radius-1);
   }
 
   &__footer {
@@ -6775,7 +6775,7 @@ noscript {
       height: auto;
       aspect-ratio: 1.9;
       background: var(--color-bg-tertiary);
-      border-radius: 8px;
+      border-radius: var(--radius-2);
       margin-bottom: 30px;
     }
 
@@ -6801,7 +6801,7 @@ noscript {
 
   &__meta {
     border: 1px solid var(--color-border-primary);
-    border-radius: 4px;
+    border-radius: var(--radius-1);
     display: flex;
     margin-bottom: 30px;
     font-size: 15px;
@@ -6911,7 +6911,7 @@ noscript {
       font-weight: 600;
       line-height: 22px;
       padding: 20px;
-      border-radius: 4px;
+      border-radius: var(--radius-1);
       border: 1px solid var(--color-border-primary);
       color: var(--color-text-brand);
       cursor: pointer;
@@ -6920,7 +6920,7 @@ noscript {
     }
 
     &.active &__title {
-      border-radius: 4px 4px 0 0;
+      border-radius: var(--radius-1) var(--radius-1) 0 0;
     }
 
     &__body {
@@ -6935,7 +6935,7 @@ noscript {
   &__domain-blocks {
     margin-top: 30px;
     border: 1px solid var(--color-border-primary);
-    border-radius: 4px;
+    border-radius: var(--radius-1);
 
     &__domain {
       border-bottom: 1px solid var(--color-border-primary);
@@ -7002,7 +7002,7 @@ noscript {
   color: var(--color-text-inverted);
   background: var(--color-bg-inverted);
   backdrop-filter: blur(8px);
-  border-radius: 8px;
+  border-radius: var(--radius-2);
   box-shadow:
     0 10px 15px -3px var(--color-shadow-primary),
     0 4px 6px -4px var(--color-shadow-primary);
@@ -7047,7 +7047,7 @@ noscript {
   cursor: pointer;
   color: var(--color-text-brand-on-inverted);
   font-weight: 700;
-  border-radius: 4px;
+  border-radius: var(--radius-1);
   padding: 0 4px;
 
   &:hover,
@@ -7341,7 +7341,7 @@ noscript {
     gap: 8px;
 
     .icon-button {
-      border-radius: 4px;
+      border-radius: var(--radius-1);
       border: 1px solid var(--color-border-primary);
       padding: 5px;
     }
@@ -7380,7 +7380,7 @@ noscript {
   background: var(--color-bg-secondary);
   border: 1px solid var(--color-border-primary);
   border-top: 0;
-  border-radius: 0 0 8px 8px;
+  border-radius: 0 0 var(--radius-2) var(--radius-2);
   padding: 15px;
   display: flex;
   align-items: center;
@@ -7517,7 +7517,7 @@ noscript {
 
     &__status {
       border: 1px solid var(--color-border-primary);
-      border-radius: 8px;
+      border-radius: var(--radius-2);
       padding: 8px;
     }
 
@@ -7669,7 +7669,7 @@ noscript {
   background: var(--color-bg-primary);
   backdrop-filter: $backdrop-blur-filter;
   border: 1px solid var(--color-border-primary);
-  border-radius: 8px;
+  border-radius: var(--radius-2);
   padding: 16px;
   width: 270px;
   display: flex;

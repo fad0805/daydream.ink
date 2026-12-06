@@ -5,7 +5,7 @@
   gap: 8px;
   background-color: var(--color-bg-brand-softest);
   color: var(--color-text-primary);
-  border-radius: 12px;
+  border-radius: var(--radius-3);
   font-size: 15px;
   line-height: 1.3333;
 }

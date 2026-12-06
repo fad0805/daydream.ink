@@ -3,9 +3,11 @@
 @use 'base';
 @use 'dark';
 @use 'light';
+@use 'shape';
 
 html {
   @include base.palette;
+  @include shape.radius;
 }
 
 [data-color-scheme='dark'] {
