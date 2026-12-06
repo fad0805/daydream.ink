@@ -102,7 +102,7 @@ services:
     # build:
     #   dockerfile: ./streaming/Dockerfile
     #   context: .
-    image: ghcr.io/glitch-soc/mastodon-streaming:v4.7.5
+    image: ghcr.io/glitch-soc/mastodon-streaming:v4.7.6
     restart: always
     env_file: .env.production
     command: node ./streaming/index.js
@@ -146,23 +146,6 @@ services:
       options:
         max-size: "10m"
         max-file: "3"
-
-  ## Uncomment to enable federation with tor instances along with adding the following ENV variables
-  ## http_hidden_proxy=http://privoxy:8118
-  ## ALLOW_ACCESS_TO_HIDDEN_SERVICE=true
-  # tor:
-  #   image: sirboops/tor
-  #   networks:
-  #      - external_network
-  #      - internal_network
-  #
-  # privoxy:
-  #   image: sirboops/privoxy
-  #   volumes:
-  #     - ./priv-config:/opt/config
-  #   networks:
-  #     - external_network
-  #     - internal_network
 
 networks:
   external_network:
