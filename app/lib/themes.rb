@@ -83,6 +83,17 @@ class Themes
     @flavours.dig(flavour, 'skins', skin, 'colors')
   end
 
+  def theme_colors_for(theme)
+    flavour, skin = theme
+    colors = @flavours.dig(flavour, 'skins', skin, 'theme_colors')
+    return THEME_COLORS if colors.blank?
+
+    {
+      dark: colors['dark'] || THEME_COLORS[:dark],
+      light: colors['light'] || THEME_COLORS[:light],
+    }
+  end
+
   private
 
   def load_theme_metadata(pathname, skin)

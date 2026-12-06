@@ -27,17 +27,23 @@ module ThemeHelper
     Themes.instance.available_theme_colors(theme)
   end
 
-  def theme_color_tags(color_scheme)
+  def theme_colors_for(theme = current_theme)
+    Themes.instance.theme_colors_for(theme)
+  end
+
+  def theme_color_tags(color_scheme, theme = current_theme)
+    colors = Themes.instance.theme_colors_for(theme)
+
     case color_scheme
     when 'auto'
       ''.html_safe.tap do |tags|
-        tags << tag.meta(name: 'theme-color', content: Themes::THEME_COLORS[:dark], media: '(prefers-color-scheme: dark)')
-        tags << tag.meta(name: 'theme-color', content: Themes::THEME_COLORS[:light], media: '(prefers-color-scheme: light)')
+        tags << tag.meta(name: 'theme-color', content: colors[:dark], media: '(prefers-color-scheme: dark)')
+        tags << tag.meta(name: 'theme-color', content: colors[:light], media: '(prefers-color-scheme: light)')
       end
     when 'light'
-      tag.meta name: 'theme-color', content: Themes::THEME_COLORS[:light]
+      tag.meta name: 'theme-color', content: colors[:light]
     when 'dark'
-      tag.meta name: 'theme-color', content: Themes::THEME_COLORS[:dark]
+      tag.meta name: 'theme-color', content: colors[:dark]
     end
   end
 

@@ -1,0 +1,4 @@
+tangerineui-lagoon:
+  theme_colors:
+    dark: '#008cb4'
+    light: '#008cb4'
