@@ -92,3 +92,8 @@ html {
   z-index: 2;
   pointer-events: none;
 }
+
+// Keep modal/lightbox backdrop translucent (missing-island only)
+.modal-root__overlay {
+  background: rgb(0 0 0 / 50%) !important;
+}
