@@ -41,3 +41,13 @@ html {
     opacity: 0;
   }
 }
+
+// Show underline on status date only on hover
+[class*='status_header__date']:any-link {
+  text-decoration: none;
+
+  &:hover,
+  &:focus-visible {
+    text-decoration: underline;
+  }
+}
