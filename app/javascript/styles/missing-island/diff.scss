@@ -63,7 +63,32 @@ html {
 ._feat_compose__sensitiveWrapper,
 [class*='feat_compose__sensitiveWrapper'],
 ._feat_compose__textarea,
-[class*='feat_compose__textarea']:not([class*='textareaWrapper'], [class*='textareaMirror']) {
+[class*='feat_compose__textarea']:not(
+  [class*='textareaWrapper'],
+  [class*='textareaMirror']
+) {
   margin-inline: calc(-1 * var(--space-2));
   padding: var(--space-3);
+}
+
+// Make hidden media spoiler box clickable anywhere (missing-island only)
+._comp_status_attachments__gallerySpoilerBox,
+[class*='status_attachments__gallerySpoilerBox'] {
+  cursor: pointer;
+}
+
+._comp_status_attachments__gallerySpoilerBox > button,
+[class*='status_attachments__gallerySpoilerBox'] > button {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border-radius: 0;
+}
+
+._comp_status_attachments__gallerySpoilerBox > p,
+[class*='status_attachments__gallerySpoilerBox'] > p {
+  position: relative;
+  z-index: 2;
+  pointer-events: none;
 }
