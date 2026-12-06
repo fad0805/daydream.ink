@@ -11,3 +11,8 @@ html {
     word-break: break-all;
   }
 }
+
+// Center columns in advanced UI when they don't fill the viewport
+.layout-multiple-columns main[data-collapsed] {
+  justify-content: safe center;
+}
