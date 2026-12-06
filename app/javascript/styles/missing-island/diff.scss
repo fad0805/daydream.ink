@@ -21,3 +21,23 @@ html {
 [class*='contentWrapper'][inert] {
   display: none;
 }
+
+// Make CW callout box clickable when action text is not visible
+[class*='callout_redesign__rootLarge']:has([class*='callout_redesign__icon']) {
+  position: relative;
+  cursor: pointer;
+
+  [class*='callout_redesign__actions'] {
+    position: absolute;
+    inset: 0;
+    margin: 0;
+    display: flex;
+  }
+
+  [class*='callout_redesign__actions'] > button {
+    flex: 1;
+    height: 100%;
+    margin: 0;
+    opacity: 0;
+  }
+}
