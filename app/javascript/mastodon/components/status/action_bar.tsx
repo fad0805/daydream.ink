@@ -138,6 +138,7 @@ export const StatusActionBar: React.FC<StatusActionBarProps> = ({
         }
         onClick={handleLikeClick}
         data-like-burst={likeBurst || undefined}
+        data-action='favourite'
         onAnimationEnd={handleLikeAnimationEnd}
         className={classes.actionsButtonGap}
       >

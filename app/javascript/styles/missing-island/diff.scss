@@ -97,3 +97,22 @@ html {
 .modal-root__overlay {
   background: rgb(0 0 0 / 50%) !important;
 }
+
+// Use star icon for likes (missing-island only)
+[data-action='favourite'] svg {
+  background-color: currentcolor;
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 256 256'%3E%3Cpath d='M239.2,97.29a16,16,0,0,0-13.81-11L166,81.17,142.72,25.81h0a15.95,15.95,0,0,0-29.44,0L90.07,81.17,30.61,86.32a16,16,0,0,0-9.11,28.06L66.61,153.8,53.09,212.34a16,16,0,0,0,24.5,17.06L128,198.49l50.41,30.91a16.4,16.4,0,0,0,24.5-17.06L189.39,153.8l45.1-39.42A16,16,0,0,0,239.2,97.29Zm-15.22,5-45.1,39.42a16,16,0,0,0-5.08,15.71L187.35,216v0l-50.42-30.91a16,16,0,0,0-16.86,0L69.66,216h0l13.55-58.6a16,16,0,0,0-5.08-15.71L33,102.35a.37.37,0,0,1,0-.09l59.44-5.14a16,16,0,0,0,13.35-9.75L128,32.08l23.2,55.29a16,16,0,0,0,13.35,9.75l59.45,5.14Z'/%3E%3C/svg%3E")
+    center / contain no-repeat;
+}
+
+[data-action='favourite'] svg > * {
+  opacity: 0;
+}
+
+[data-action='favourite'][aria-pressed='true'] {
+  color: #ffb900;
+}
+
+[data-action='favourite'][aria-pressed='true'] svg {
+  mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 256 256'%3E%3Cpath d='M234.29,114.85l-45,38.83L203,211.75a16.4,16.4,0,0,1-24.5,17.82L128,198.49,77.47,229.57A16.4,16.4,0,0,1,53,211.75l13.76-58.07-45-38.83A16.46,16.46,0,0,1,31.08,86l59-4.76,22.76-55.08a16.36,16.36,0,0,1,30.27,0l22.75,55.08,59,4.76a16.46,16.46,0,0,1,9.37,28.86Z'/%3E%3C/svg%3E");
+}
