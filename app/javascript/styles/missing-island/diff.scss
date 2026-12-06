@@ -43,6 +43,7 @@ html {
 }
 
 // Show underline on status date only on hover
+._comp_status_header__date:any-link,
 [class*='status_header__date']:any-link {
   text-decoration: none;
 
