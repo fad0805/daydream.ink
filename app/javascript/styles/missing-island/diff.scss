@@ -15,6 +15,7 @@ html {
 // Center columns in advanced UI when they don't fill the viewport
 .layout-multiple-columns main[data-collapsed] {
   justify-content: safe center;
+  margin-inline-start: calc(var(--sidebar-width) + var(--multi-column-gap));
 }
 
 // Increase icon and divider spacing in the collapsed sidebar in advanced UI
