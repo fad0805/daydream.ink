@@ -20,7 +20,8 @@ html {
 
 // Increase icon and divider spacing in the collapsed sidebar in advanced UI
 // (missing-island only)
-.layout-multiple-columns main[data-collapsed='true']
+.layout-multiple-columns
+  main[data-collapsed='true']
   [class*='navigation_panel_collapsed__list'] {
   > li {
     padding-bottom: calc(var(--space-half) * 1.3);
@@ -46,7 +47,7 @@ html {
 // Align navigation menu indicator to the top (missing-island only)
 body [class*='navigation_panel_navigation_link__menuIndicatorIcon'] {
   top: 1.3px;
-  inset-inline-end: 0.01rem;
+  inset-inline-end: 2px;
 }
 
 // Fully hide CW content until revealed
