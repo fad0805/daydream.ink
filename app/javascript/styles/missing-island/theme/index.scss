@@ -8,6 +8,8 @@
 html {
   @include base.palette;
   @include shape.radius;
+
+  --fs-15: 1rem;
 }
 
 [data-color-scheme='dark'] {
