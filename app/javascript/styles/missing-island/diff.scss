@@ -35,6 +35,12 @@ html {
   }
 }
 
+// Align navigation menu indicator to the top (missing-island only)
+body [class*='navigation_panel_navigation_link__menuIndicatorIcon'] {
+  top: 1.3px;
+  inset-inline-end: 0.01rem;
+}
+
 // Fully hide CW content until revealed
 [class*='contentWrapper'][inert] {
   display: none;
