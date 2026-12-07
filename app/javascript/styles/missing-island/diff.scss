@@ -94,14 +94,18 @@ body [class*='navigation_panel_navigation_link__menuIndicatorIcon'] {
 
 // Compose sensitive wrapper / textarea spacing (missing-island only)
 ._feat_compose__sensitiveWrapper,
-[class*='feat_compose__sensitiveWrapper'],
+[class*='feat_compose__sensitiveWrapper'] {
+  margin-inline: calc(-1 * var(--space-2));
+  padding: var(--space-3);
+}
+
 ._feat_compose__textarea,
 [class*='feat_compose__textarea']:not(
   [class*='textareaWrapper'],
   [class*='textareaMirror']
 ) {
   margin-inline: calc(-1 * var(--space-2));
-  padding: var(--space-3);
+  padding: var(--space-2) var(--space-3);
 }
 
 // Make hidden media spoiler box clickable anywhere (missing-island only)
