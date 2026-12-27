@@ -27,26 +27,6 @@ module ThemeHelper
     Themes.instance.available_theme_colors(theme)
   end
 
-  def theme_colors_for(theme = current_theme)
-    Themes.instance.theme_colors_for(theme)
-  end
-
-  def theme_color_tags(color_scheme, theme = current_theme)
-    colors = Themes.instance.theme_colors_for(theme)
-
-    case color_scheme
-    when 'auto'
-      ''.html_safe.tap do |tags|
-        tags << tag.meta(name: 'theme-color', content: colors[:dark], media: '(prefers-color-scheme: dark)')
-        tags << tag.meta(name: 'theme-color', content: colors[:light], media: '(prefers-color-scheme: light)')
-      end
-    when 'light'
-      tag.meta name: 'theme-color', content: colors[:light]
-    when 'dark'
-      tag.meta name: 'theme-color', content: colors[:dark]
-    end
-  end
-
   def custom_stylesheet
     return if active_custom_stylesheet.blank?
 
@@ -71,8 +51,11 @@ module ThemeHelper
     # NOTE: this is slightly different from upstream, as it's a derived value used
     # for the sole purpose of pointing to the appropriate stylesheet pack.
     # Settings and admin pages are Rails-rendered, so they always use the default
-    # flavour's styles even when the web app itself runs another flavour.
-    flavour = controller_path.match?(%r{\A(settings|admin)/}) && current_flavour == 'legacy' ? 'glitch' : current_flavour
+    # flavour's styles even when the web app itself runs another flavour. The admin
+    # layout is shared by pages outside settings/ and admin/ (e.g. /auth/edit), so
+    # detect it from the body class it sets as well.
+    admin_layout = controller_path.match?(%r{\A(settings|admin)/}) || content_for(:body_classes).to_s.split.include?('admin')
+    flavour = admin_layout && current_flavour == 'legacy' ? 'glitch' : current_flavour
     skin = [current_user&.setting_skin, Setting.skin, 'default'].find { |candidate| Themes.instance.skins_for(flavour).include?(candidate) }
 
     [flavour, skin]
